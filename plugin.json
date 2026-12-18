@@ -1,0 +1,17 @@
+{
+  "name": "dgt-bct-marketplace-mau02-05",
+  "displayName": "Đăng ký Sàn TMĐT trung gian (Tích đỏ Mẫu 02 và Đề án Mẫu 05 NĐ 248/2026)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-bct-marketplace-mau02-05",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Đăng ký Sàn TMĐT trung gian (Tích đỏ Mẫu 02 và Đề án Mẫu 05 NĐ 248/2026) - Lập trọn bộ hồ sơ đăng ký Sàn giao dịch TMĐT | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-bct-marketplace-mau02-05 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-bct-marketplace-mau02-05"
+  ]
+}
